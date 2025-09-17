@@ -1,0 +1,103 @@
+
+.hero {
+  height: 90vh;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  padding: 15px 20px;
+  color: #fff;
+  z-index: 1;
+  margin-top: 70px; /* to adjust for fixed navbar */
+}
+
+
+.hero h1 {
+  font-size:9rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+
+.hero-leaf-left {
+  position: absolute;
+  left: 0;
+  bottom: 10x;  /* ✅ fixed */
+  margin-top: 300px;
+  z-index: 3;
+    transform: translateY(-50%);
+
+  width: 400px;
+  height: 500px;
+}
+
+.hero-leaf-right {
+  position: absolute;
+  right: 0;
+  bottom: 10px; 
+  width: 400px; 
+   transform: translateY(-30%); 
+z-index: 3;
+  height: 500px;
+}
+
+.hero-body {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  text-align: center;
+}
+.hero-content {
+  display: flex;   
+  
+  padding: 0 15px;
+  justify-content: space-between;
+}
+.hero-h1-char {
+    background: linear-gradient(to bottom, #ffffff , #cccccc89);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.hero-text {
+      z-index: 3;
+
+    font-size:40px;
+    color: yellow;
+    text-align: center;
+    width: 250px;
+}
+
+.subtitle {
+  font-size: 18px;
+  line-height: 22px;  
+
+  width: 300px;
+    z-index:3;
+
+  text-align: left;
+font-family: "Mona Sans", sans-serif
+
+}
+.view-cocktail {
+    z-index: 3;
+}
+.hero-video {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60vh;   /* 👈 adjust this (30–50vh) depending on how much you want visible */
+  z-index: 2;    /* 👈 behind content */
+  overflow: hidden;
+}
+
+.hero-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* makes video fill the container */
+}

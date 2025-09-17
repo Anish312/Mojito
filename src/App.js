@@ -1,23 +1,17 @@
-import logo from './logo.svg';
+import gsap from 'gsap';
 import './App.css';
-
+import { ScrollTrigger, SplitText } from 'gsap/all';
+import Navbar from './components/navbar/Navbar';
+import Banner from './components/banner/Banner';
+import Space from './components/Space';
+gsap.registerPlugin(ScrollTrigger, SplitText);
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <Navbar/>
+      <Banner/>
+      <Space/>
+
     </div>
   );
 }
