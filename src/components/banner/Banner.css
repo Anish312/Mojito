@@ -1,6 +1,6 @@
 
 .hero {
-  height: 90vh;
+  height: 100vh;
   width: 100%;
   background-color: black;
   display: flex;
@@ -9,7 +9,9 @@
   padding: 15px 20px;
   color: #fff;
   z-index: 1;
-  margin-top: 70px; /* to adjust for fixed navbar */
+  margin-top: 70px; 
+    overflow: hidden;
+
 }
 
 
@@ -52,7 +54,7 @@ z-index: 3;
 }
 .hero-content {
   display: flex;   
-  
+  overflow: hidden;
   padding: 0 15px;
   justify-content: space-between;
 }

@@ -72,6 +72,7 @@ function Banner() {
           end: endValue,
           scrub: true,
           pin: true,
+          pinSpacing: false,
           onEnter: () => videoEl.play(),
           onEnterBack: () => videoEl.play(),
           onLeave: () => videoEl.pause(),
